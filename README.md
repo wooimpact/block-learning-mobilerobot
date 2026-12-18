@@ -23,3 +23,14 @@
 - [RFID·SPI·Wi-Fi 기술 학습 노트](docs/learning/rfid-spi-wifi.md)
 - [인식·송신 구간의 현재 검증 범위와 장비 확보 후 확인 방법](docs/verification/rfid-transmission-validation.md)
 - [발표·코드 캡처·시연 영상의 근거 위치](docs/evidence/rfid-source-index.md)
+
+
+## 시제품과 팀 시연
+
+| 입력: RFID 알파벳 블록 | 출력: Temi 화면 |
+| --- | --- |
+| ![5슬롯 인식판에 배치된 DANCE 블록](media/photos/dance-blocks.jpg) | ![Temi 화면에 표시된 DANCE](media/photos/temi-dance-display.jpg) |
+
+5슬롯 인식판에 블록을 놓아 `DANCE`를 구성하고, 팀 시연에서 Temi 화면에 같은 단어를 표시했습니다. 원본 시연 영상에는 이어서 Temi가 회전하는 장면이 있습니다. 이 사진들은 당시 시연 기록이며, 인식률 측정이나 RFID부터 Firebase까지의 전 구간을 재검증한 결과는 아닙니다.
+
+추가 사진: [빈 인식판과 케이스](media/photos/rfid-reader-tray.jpg) · [DANCE 시연 중 Temi 전경](media/photos/temi-dance-demo-frame.jpg)
