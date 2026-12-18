@@ -14,7 +14,7 @@
 
 RFID 기반 알파벳 블록 인식 시스템과 Temi 모바일 로봇을 연동한 영어 학습용 프로젝트입니다.
 
-**[모바일로봇 프로젝트 포트폴리오 V1 다운로드 (PDF)](docs/portfolio/포트폴리오_모바일로봇_V1_이우열.pdf)**
+**[모바일로봇 프로젝트 포트폴리오 V1 다운로드 (PDF)](docs/portfolio/mobile-robot-portfolio-v1-wooyeol.pdf)**
 
 - Author: 이우열
 - Role: Team Leader / Hardware Design / CAD / 3D Printing
