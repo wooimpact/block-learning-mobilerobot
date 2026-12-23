@@ -6,10 +6,10 @@
 
 AutoCAD, 3D Printing, RFID, Arduino, WeMos, Firebase, Android, Temi SDK
 
-## Version 2
+## Version 3
 
 - 제작자: 이우열
 - 형식: PDF, 5쪽
-- 주요 내용: 팀 역할, 시스템 구조와 설계 변경 이유, 블록·인식판 치수, RFID 인식 저하 해결 과정, 시연 결과
+- 주요 내용: 팀 역할, 시스템 구조와 설계 변경 이유, 블록·인식판의 최종 설계 값, RFID 인식 저하 해결 과정, 시연 결과
 
-[모바일로봇 포트폴리오 V2 보기](./mobile-robot-portfolio-v2-wooyeol.pdf)
+[모바일로봇 포트폴리오 V3 보기](./mobile-robot-portfolio-v3-wooyeol.pdf)
